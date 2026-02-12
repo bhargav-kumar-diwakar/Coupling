@@ -1,0 +1,8 @@
+package tight1;
+
+public class UserService {
+    NotificationService notificationService = new NotificationService();
+    public void notifyUser(String message){
+        notificationService.send(message);
+    }
+}
